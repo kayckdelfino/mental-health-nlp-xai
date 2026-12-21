@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software in research, please cite the associated published article."
+title: "Transformer Models and Explainability for Detecting Psychological Distress in Social Media Text"
+abstract: "A reproducible experimental pipeline for analyzing linguistic cues associated with psychological distress in social media text using Transformer-based models and Explainable AI techniques."
+type: software
+
+authors:
+  - family-names: "Delfino"
+    given-names: "Kayck Gabriel Jesus"
+
+license: MIT
+repository-code: "https://github.com/kayckdelfino/mental-health-nlp-xai"
+url: "https://github.com/kayckdelfino/mental-health-nlp-xai"
+
+preferred-citation:
+  type: article
+  title: "MODELOS TRANSFORMER E EXPLICABILIDADE NA DETECÇÃO DE INDÍCIOS DE SOFRIMENTO PSICOLÓGICO EM TEXTOS DE MÍDIAS SOCIAIS"
+  authors:
+    - family-names: "Delfino"
+      given-names: "Kayck Gabriel Jesus"
+    - family-names: "Silva"
+      given-names: "Ruth Aparecida Viana da"
+    - family-names: "Paiva"
+      given-names: "Rodrigo Rodrigues da Cunha"
+    - family-names: "Gomide"
+      given-names: "Rodrigo de Sousa"
+  journal: "Profiscientia"
+  issue: "21"
+  pages: "e20260001"
+  date-published: "2026-11-27"
+  doi: "10.61803/1806-0285.21.2026.237"
+  url: "https://profiscientia.ifmt.edu.br/profiscientia/article/view/237"
