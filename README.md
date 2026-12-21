@@ -236,6 +236,7 @@ The `src/` modules can also be used programmatically:
 
 ```python
 import sys
+
 sys.path.append("src/")
 
 from preprocessing import preprocess_dataframe
@@ -312,11 +313,11 @@ Intended for:
 
 ## Citation
 
-If you use this repository in your research, please reference it directly:
+If you use this work in your research, please cite the published article:
 
-> Delfino, K. (2025). *Transformer Models and Explainability for Detecting Psychological Distress in Social Media Text*. GitHub repository. [github.com/kayckdelfino/mental-health-nlp-xai](https://github.com/kayckdelfino/mental-health-nlp-xai)
+> DELFINO, K. G. J. *et al.* MODELOS TRANSFORMER E EXPLICABILIDADE NA DETECÇÃO DE INDÍCIOS DE SOFRIMENTO PSICOLÓGICO EM TEXTOS DE MÍDIAS SOCIAIS. **Profiscientia**, n. 21, p. e20260001, 27 nov. 2026. DOI: [10.61803/1806-0285.21.2026.237](https://doi.org/10.61803/1806-0285.21.2026.237).
 
-A formal citation entry (BibTeX, APA) will be added here upon publication.
+**Published in:** [Profiscientia, Issue 21 (2026)](https://profiscientia.ifmt.edu.br/profiscientia/article/view/237).
 
 ---
 
